@@ -23,4 +23,4 @@ Change the current popout as follows:
 
 ## Mockup
 
-![](https://www.dropbox.com/s/ukn4zgin54pcwqq/20160626_154041.jpg)
+![](https://www.dropbox.com/s/ukn4zgin54pcwqq/20160626_154041.jpg?raw=1)
